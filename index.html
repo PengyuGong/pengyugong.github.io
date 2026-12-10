@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pengyu Gong, Ph.D. student at Huazhong University of Science and Technology. Research in LLM inference systems and distributed storage.">
+  <title>Pengyu Gong | Academic Homepage</title>
+  <link rel="canonical" href="https://pengyugong.github.io/">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17272b;
+      --muted: #4c6066;
+      --accent: #00635b;
+      --tint: #e8f3ef;
+      --rule: #d7e2df;
+      --paper: #fbfcfb;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, "Segoe UI", sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: .19em; }
+    a:hover { color: var(--ink); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    p, ul, ol, dl { margin: 0; }
+    h1, h2, h3 { margin: 0; line-height: 1.2; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+
+    .skip-link {
+      position: absolute;
+      top: .7rem;
+      left: .7rem;
+      z-index: 2;
+      padding: .4rem .8rem;
+      background: white;
+      transform: translateY(-200%);
+    }
+    .skip-link:focus { transform: none; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 16rem minmax(0, 1fr);
+      gap: clamp(2rem, 6vw, 5.5rem);
+      max-width: 73rem;
+      margin-inline: auto;
+      padding: clamp(2.25rem, 6vw, 5rem) clamp(1.2rem, 4vw, 3.5rem) 3rem;
+    }
+    .profile {
+      align-self: start;
+      position: sticky;
+      top: 2rem;
+      padding-top: 1rem;
+      border-top: 3px solid var(--accent);
+    }
+    h1 { font-size: clamp(2.1rem, 4vw, 2.7rem); letter-spacing: -.035em; }
+    .name-cn { margin-top: .3rem; color: var(--muted); font-size: 1.05rem; }
+    .position { margin-top: 1.1rem; font-weight: 650; }
+    .affiliation { margin-top: .25rem; color: var(--muted); font-size: .92rem; }
+    .contact { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: 1rem; font-size: .92rem; }
+    .contact a { overflow-wrap: anywhere; }
+    nav { margin-top: 1.45rem; padding-top: .85rem; border-top: 1px solid var(--rule); }
+    nav ul { list-style: none; padding: 0; }
+    nav a { display: inline-block; padding: .2rem 0; font-size: .91rem; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+
+    main { min-width: 0; }
+    section + section { margin-top: 2.5rem; padding-top: 1.55rem; border-top: 1px solid var(--rule); }
+    h2 { margin-bottom: .8rem; font-size: clamp(1.65rem, 3vw, 2.05rem); letter-spacing: -.02em; }
+    .interests { margin-top: .85rem; color: var(--muted); }
+    .papers { list-style: none; padding: 0; }
+    .paper { padding: 1rem 0; }
+    .paper + .paper { border-top: 1px solid var(--rule); }
+    .paper h3 { font-size: 1.05rem; line-height: 1.4; margin: .38rem 0; }
+    .authors, .venue { color: var(--muted); font-size: .9rem; }
+    .authors strong { color: var(--ink); }
+    .paper-links { margin-top: .35rem; font-size: .86rem; }
+    .paper-links a + a { margin-left: .8rem; }
+    .labels { display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; }
+    .label { color: var(--accent); background: var(--tint); border-radius: .25rem; padding: .07rem .45rem; font-size: .77rem; font-weight: 650; }
+    .rank, .note { color: var(--muted); font-size: .84rem; }
+    .note { margin-top: .25rem; }
+    .timeline div { display: grid; grid-template-columns: 8.3rem minmax(0, 1fr); gap: .7rem; padding: .42rem 0; }
+    .timeline dt { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .9rem; }
+    .timeline dd { margin: 0; }
+    .item-list { padding-left: 1.2rem; }
+    .item-list li + li { margin-top: .45rem; }
+
+    @media (max-width: 800px) {
+      .layout { grid-template-columns: 1fr; gap: 1.65rem; }
+      .profile { position: static; }
+      nav ul { display: flex; flex-wrap: wrap; gap: .15rem 1rem; }
+    }
+    @media (max-width: 440px) {
+      .timeline div { grid-template-columns: 1fr; gap: .02rem; padding: .38rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="layout">
+    <header class="profile">
+      <h1>Pengyu Gong</h1>
+      <p class="name-cn" lang="zh-CN">宫鹏宇</p>
+      <p class="position">Ph.D. Student</p>
+      <p class="affiliation">School of Computer Science and Technology<br>
+        Huazhong University of Science and Technology<br>Wuhan, China</p>
+      <div class="contact">
+        <a href="mailto:edgargong@hust.edu.cn">edgargong@hust.edu.cn</a>
+        <a href="https://github.com/PengyuGong">GitHub</a>
+      </div>
+      <nav aria-label="On this page">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#service">Academic Service</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#honors">Honors</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>I am a Ph.D. student in computer science at Huazhong University of Science and Technology (HUST), advised by Prof. Yuchong Hu. I work on scheduling for large language model inference and data placement in distributed storage systems.</p>
+        <p class="interests"><strong>Research interests:</strong> LLM serving, MoE inference, and distributed storage.</p>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <ol class="papers">
+          <li class="paper">
+            <div class="labels"><span class="label">DATE 2027</span><span class="rank">CCF B · Accepted</span></div>
+            <h3>ThreshSched: Threshold-Aware Scheduling for Data Parallelism Load Balancing in MoE Inference</h3>
+            <p class="authors"><strong>Pengyu Gong</strong>, Wenxiang Zhou, Yuchong Hu<sup>*</sup>, Xingyuan Liu, Shi Dun, Chuang Gan, Dan Feng.</p>
+            <p class="venue">Proceedings of the 2027 Design, Automation &amp; Test in Europe Conference &amp; Exhibition, Dresden, Germany.</p>
+            <p class="paper-links"><a href="https://www.date-conference.com/call-for-papers">DATE 2027 conference</a></p>
+          </li>
+          <li class="paper">
+            <div class="labels"><span class="label">FAST 2027</span><span class="rank">CCF A · Accepted</span></div>
+            <h3>BLAST: Balancing Ceph Storage via Proactive Imbalance Compensation</h3>
+            <p class="authors"><strong>Pengyu Gong</strong>, Yuchong Hu<sup>*</sup>, Hua Cheng, Rui Tan, Patrick P. C. Lee, Zhao Chen, Tianjie Zhang, Dan Feng.</p>
+            <p class="venue">Proceedings of the 25th USENIX Conference on File and Storage Technologies, Renton, WA, USA.</p>
+            <p class="paper-links"><a href="https://www.usenix.org/conference/fast27">FAST 2027 conference</a></p>
+          </li>
+          <li class="paper">
+            <div class="labels"><span class="label">FAST 2025</span><span class="rank">CCF A</span></div>
+            <h3>Revisiting Network Coding for Warm Blob Storage</h3>
+            <p class="authors">Chuang Gan, Yuchong Hu, Leyan Zhao, Xin Zhao, <strong>Pengyu Gong</strong>, Dan Feng.</p>
+            <p class="venue">23rd USENIX Conference on File and Storage Technologies, Santa Clara, CA, USA, pp. 139–154.</p>
+            <p class="paper-links"><a href="https://www.usenix.org/conference/fast25/presentation/gan">USENIX paper page</a><a href="https://www.usenix.org/system/files/fast25-gan.pdf">PDF</a></p>
+          </li>
+          <li class="paper">
+            <div class="labels"><span class="label">ICCD 2023</span><span class="rank">CCF B</span></div>
+            <h3>Enabling Encrypted Delta Compression for Outsourced Storage Systems via Preserving Similarity</h3>
+            <p class="authors">Chuang Gan, Yuchong Hu, Leyan Zhao, Xin Zhao, <strong>Pengyu Gong</strong>, Wenhao Zhang, Lin Wang, Dan Feng.</p>
+            <p class="venue">41st IEEE International Conference on Computer Design, Washington, DC, USA, pp. 231–238.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1109/ICCD58817.2023.00043">DOI / IEEE paper</a></p>
+          </li>
+        </ol>
+        <p class="note"><sup>*</sup> Corresponding author.</p>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <dl class="timeline">
+          <div><dt>2025–present</dt><dd>Ph.D. student in Computer Science and Technology, HUST</dd></div>
+          <div><dt>2023–2025</dt><dd>Master’s studies in Computer Science and Technology, HUST. Transferred to the Ph.D. program in 2025.</dd></div>
+          <div><dt>2019–2023</dt><dd>B.Eng. in Computer Science and Technology, HUST</dd></div>
+        </dl>
+      </section>
+
+      <section id="service" aria-labelledby="service-heading">
+        <h2 id="service-heading">Academic Service</h2>
+        <p>Artifact Evaluation Committee Member, <a href="https://sysartifacts.github.io/atc2026/committee">ACM ATC 2026</a>.</p>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <dl class="timeline">
+          <div><dt>2026</dt><dd>Computer Science Practice Team Lead, HUST “Yuzhu Program” (<span lang="zh-CN">喻竹计划</span>)</dd></div>
+          <div><dt>May–Aug. 2025</dt><dd>Intern, Data Department, ByteDance</dd></div>
+        </dl>
+      </section>
+
+      <section id="honors" aria-labelledby="honors-heading">
+        <h2 id="honors-heading">Selected Honors</h2>
+        <ul class="item-list">
+          <li>Outstanding Individual in Social Practice, HUST, 2026</li>
+          <li>Second Prize, Challenge Track, 3rd Massive Storage Student Competition, 2026</li>
+          <li>Hubei Silver Award and HUST Gold Award, China International College Students’ Innovation Competition, 2025</li>
+          <li>Outstanding Graduate and Outstanding Undergraduate Thesis, HUST, 2023</li>
+          <li>TECH4ALL Special Award and National Final Third Prize, Huawei ICT Competition China, 2021</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
